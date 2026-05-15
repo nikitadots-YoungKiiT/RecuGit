@@ -1,1 +1,4 @@
 # RecuGit
+
+Nikita Dotsenko
+
